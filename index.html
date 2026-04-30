@@ -4,29 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Registration Form</title>
+    <link rel="stylesheet" href="./style.css">
 
 </head>
 <body>
     <form action="">
-    <header><h1>Student Registration Form</h1></header> 
+    <header><h2>Student Registration Form</h2></header>
+
+     <!--Name-->
     <label for=""><p>Full Name: </p></label>
-    <input type="name" placeholder="Enter your name" required>
+    <input type="text" placeholder="Enter your name" required>
 
-
+      <!--Email-->
      <label for=""><p>Email:</p></label>
-    <input type="email" placeholder="Enter your Email" required>
+    <input type="email" placeholder="Enter your email" required>
 
-     
+     <!--Password-->
      <label for=""><p>Password:</p></label>
-    <input type="password" placeholder="Enter your Password" required>
+    <input type="password" placeholder="Enter your password" required>
 
-      <label for="Gender"><p>Gender:</p></label>
-      <label for="male">Male</label>
+      <!--Gender-->
+      <label  for="Gender"><p>Gender:</p></label>
+
+    <label  for="male">Male</label>
     <input type="radio"name="Gender" id="male" required>
 
     <label for="female" >Female</label>
     <input type="radio" name = "Gender" id="female" required>
 
+      <!--Skills-->
    <label for="HTML"><p>Skills:</p></label>
      <label for="HTML">HTML</label>
    <input type="checkbox" name="Skills" id="HTML" required>
@@ -36,17 +42,19 @@
 
    <label for="JavaScript">JavaScript</label>
    <input type="checkbox" name="Skills" id="JavaScript" required>
-
+    <!--Date of birth-->
    <label for="DOB"><p>Date of Birth:</p></label>
    <input type="date" name="DOB" id="DOB" required>
    <br>
-   <br>
+   <br>  <!--Button-->
          <tr>
          <td><button type="submit">Register</button></td>
          </tr>
 </form>
+
     <hr>
-  <table border="2" cellPadding = 8;>
+     <h3>Submitted Students(List):</h3>
+  <table border="2" cellPadding = 8;>  <!--cellpadding specifies the space between the cell content and the cell border.--->
     <thead>
      <tr>
     <th>Name</th>
@@ -56,7 +64,6 @@
     <th>DOB</th>
      </tr>
     </thead>
-
      <tr>
         <td>Alice</td>
         <td>Alice@Example.com</td>
@@ -64,7 +71,6 @@
         <td>HTML,CSS</td>
         <td>2002-05-10</td>
      </tr>
-
      <tr>
         <td>Bob</td>
         <td>Bob@Example.com</td>
@@ -72,12 +78,6 @@
         <td>JavaScript</td>
         <td>2001-11-22</td>
      </tr>
-
-
-
-  
   </table>
-
-
 </body>
 </html>
