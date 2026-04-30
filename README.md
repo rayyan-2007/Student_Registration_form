@@ -80,25 +80,6 @@ Simple and clean form layout without styling (pure HTML).
 
 ---
 
-## 🧩 Practice Challenges
-
-Do NOT skip these:
-
-1. Add a **Date of Birth** field
-2. Add **file upload (profile photo)**
-3. Make some fields **required**
-4. Add pattern validation for phone number
-5. Group inputs using `<fieldset>` and `<legend>`
-6. Try replacing submit button with custom button
-
-Think:
-
-* Why do we use `<label>`?
-* What happens if `name` attribute is missing?
-* Why radio buttons need same `name`?
-
----
-
 # 👤 About
 
 This project is created as part of learning HTML fundamentals. It focuses on building strong basics in form handling and structure before moving to styling and scripting.
